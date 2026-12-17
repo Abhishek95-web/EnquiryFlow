@@ -1,0 +1,98 @@
+{
+  "booking": [
+    "Can I arrange for someone to inspect my dishwasher tomorrow?",
+    "I need an engineer at my home to diagnose the refrigerator.",
+    "Please arrange an inspection at home on Friday afternoon.",
+    "Could somebody take a look at my washing machine next week?",
+    "I would like a service appointment for my oven.",
+    "When can an engineer come to my house?",
+    "Set up a time for a professional to inspect my dryer.",
+    "I want to book a repair for my microwave.",
+    "Is anyone available to come this weekend?",
+    "Please organize a home repair service for my appliance."
+  ],
+  "pricing": [
+    "What would the approximate expense be for a replacement motor?",
+    "What is the estimated cost of replacing a dishwasher pump?",
+    "Please give me the expected amount for the service.",
+    "Is diagnosis included in the repair fee?",
+    "Could you share the tariff for a home inspection?",
+    "I need an itemized quotation for the fridge repair.",
+    "What's the ballpark figure for fixing my oven?",
+    "How much do you charge for replacing a compressor?",
+    "Is replacing the part economical or too costly?",
+    "Please tell me the labour rates for washer repairs."
+  ],
+  "status": [
+    "Has my dishwasher returned from your workshop?",
+    "Did the replacement component arrive for my machine?",
+    "I dropped my appliance off last Tuesday, is it finished?",
+    "Can you tell me where my repair stands?",
+    "Is the refrigerator ready to collect from your store?",
+    "I am checking the current progress of my service ticket.",
+    "Any news about the oven I left with you?",
+    "Has the spare part reached your workshop?",
+    "Is my repair order ready for collection?",
+    "Please check my repair reference and let me know the update."
+  ],
+  "cancellation": [
+    "I won't be at home tomorrow, can we pick another day?",
+    "Please remove the visit scheduled for Monday.",
+    "Something came up and I need to change the date.",
+    "I found another solution and don't need the repair anymore.",
+    "Could we shift the inspection to next Saturday?",
+    "I am unable to attend the slot arranged earlier.",
+    "Please call off the booking for Tuesday.",
+    "I don't require your engineer anymore.",
+    "Can we rearrange the planned service to later in the week?",
+    "I want to reschedule the appointment already confirmed."
+  ],
+  "billing": [
+    "The amount was deducted from my account two times.",
+    "I need a copy of the tax document for the work.",
+    "I have not received my payment acknowledgement.",
+    "The amount on the invoice is different from what I agreed.",
+    "Could you return the extra amount I transferred?",
+    "There is an incorrect line item in my bill.",
+    "The refund has not reached my account.",
+    "My card was charged twice for your service.",
+    "Please provide a receipt for my completed repair.",
+    "I paid more than the agreed amount."
+  ],
+  "complaint": [
+    "Your engineer was disrespectful to my family.",
+    "The problem came back a day after the repair.",
+    "The worker left without solving anything.",
+    "I am really upset about the service I received.",
+    "The experience was unacceptable and I want a manager.",
+    "My oven is in a worse condition after your engineer left.",
+    "Nobody came despite confirming the service.",
+    "The earlier fix failed and now the machine does not work.",
+    "Your staff did not behave professionally.",
+    "I am not satisfied with the quality of the work."
+  ],
+  "safety": [
+    "The plug became extremely hot and started melting.",
+    "The socket is producing smoke and my appliance smells burnt.",
+    "There is an electrical shock whenever I touch the casing.",
+    "A strong smell of gas is coming from the cooker.",
+    "The wire caught fire and there are flames.",
+    "The power cord is overheating and melting.",
+    "The microwave is throwing sparks.",
+    "I got shocked touching the washer.",
+    "The appliance made a bang and the outlet is smoking.",
+    "There is a burning smell near the electric cable."
+  ],
+  "other": [
+    "Hello, I would like to talk about something.",
+    "Can someone please contact me?",
+    "Thank you for your help.",
+    "I am looking for a job in your company.",
+    "Do you sell brand new appliances?",
+    "I need some information but I am not sure what.",
+    "Could you connect me with the correct person?",
+    "Where is your office located?",
+    "Please let me know who I should speak with.",
+    "This is an unrelated question about your business."
+  ]
+}

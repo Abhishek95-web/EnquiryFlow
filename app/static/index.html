@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>EnquiryFlow — Support operations</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="EnquiryFlow home"><span class="brandmark">E<span>.</span></span><span>EnquiryFlow<small>Support operations</small></span></a>
+    <div class="sidebar-label">WORKSPACE</div>
+    <nav aria-label="Inbox filters">
+      <button class="nav active" data-filter="all"><span class="nav-icon">▤</span> All enquiries <span class="nav-count" id="nav-all">0</span></button>
+      <button class="nav" data-filter="ready"><span class="nav-icon">✓</span> Ready for approval <span class="nav-count" id="nav-ready">0</span></button>
+      <button class="nav" data-filter="review"><span class="nav-icon">!</span> Needs attention <span class="nav-count" id="nav-review">0</span></button>
+      <button class="nav" data-filter="approved"><span class="nav-icon">↗</span> Approved <span class="nav-count" id="nav-approved">0</span></button>
+      <button class="nav" data-filter="unresolved"><span class="nav-icon" aria-hidden="true">○</span> Unresolved <span class="nav-count" id="nav-unresolved">0</span></button>
+      <button class="nav" data-filter="overdue"><span class="nav-icon" aria-hidden="true">◷</span> Overdue <span class="nav-count" id="nav-overdue">0</span></button>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="mode"><span class="dot" id="mode-dot"></span><div><strong id="mode-title">Connecting...</strong><small id="mode-description">Checking engine status</small></div></div>
+      <div class="workspace"><span class="workspace-avatar">F</span><div><strong>FixDesk</strong><small>Demo workspace</small></div></div>
+    </div>
+  </aside>
+  <main>
+    <header class="topbar"><div class="crumb">Workspace <span>/</span> Enquiries</div><div class="topbar-actions"><input type="file" id="import-file" accept=".eml,message/rfc822" hidden><button class="subtle" id="import-button" title="Import an exported email file">Import email</button><button class="subtle" id="sync-button" hidden>Sync inbox</button><button class="primary" id="new-button">+ New enquiry</button></div></header>
+    <div class="content">
+      <div class="intro"><div><p class="eyebrow">SERVICE OPERATIONS</p><h1>Enquiry inbox</h1><p class="muted">Review requests, track deadlines and approve replies.</p></div><div class="intro-actions"><button class="subtle" id="evaluation-button">Evaluation</button><button class="subtle" id="refresh-button">↻ Refresh</button></div></div>
+      <section class="metrics" aria-label="Enquiry summary">
+        <article><span>Total enquiries</span><strong id="total">0</strong><small>All received requests</small></article>
+        <article><span>Ready for approval</span><strong id="ready" class="teal">0</strong><small>Policy-based drafts</small></article>
+        <article><span>Needs attention</span><strong id="review" class="amber">0</strong><small>Human review required</small></article>
+        <article><span>Approved drafts</span><strong id="approved">0</strong><small>Not sent automatically</small></article>
+      </section>
+      <div class="tools workspace-tools">
+        <button class="subtle" id="analytics">Analytics</button>
+        <button class="subtle" id="settings">Business settings</button>
+        <button class="subtle" id="gmail">Gmail</button>
+        <div id="gmail-tools" hidden>
+          <button class="subtle" id="sync-now">Sync Gmail</button>
+          <label><input type="checkbox" id="auto-sync"> Auto-sync every minute</label>
+          <small id="sync-status" role="status"></small>
+        </div>
+        <span id="alerts" role="status"></span>
+      </div>
+      <div id="notice" hidden><span role="status" aria-live="polite"></span><button class="icon-button" aria-label="Dismiss notification">×</button></div>
+      <section class="desk">
+        <div class="inbox">
+          <div class="inbox-head"><h2 id="filter-title">All enquiries</h2><span id="shown" class="count"></span></div>
+          <div class="search-wrap"><label class="sr-only" for="search">Search enquiries</label><span>⌕</span><input id="search" type="search" placeholder="Search inbox"></div>
+          <div id="enquiry-list" class="enquiry-list" aria-label="Enquiries"></div>
+        </div>
+        <article class="detail" id="detail" aria-busy="true"><div class="empty" role="status">Loading enquiries…</div></article>
+      </section>
+      <footer>Verify the sender before replying. Only “Send now” delivers an email.</footer>
+    </div>
+  </main>
+</div>
+<dialog id="new-dialog">
+  <form id="new-form">
+    <div class="dialog-header"><div><p class="eyebrow">INCOMING REQUEST</p><h2>New enquiry</h2></div><button type="button" id="close-dialog" class="icon-button" aria-label="Close">×</button></div>
+    <p class="muted">Enter a fictional customer request or try a sample.</p>
+    <div class="sample-row"><button type="button" class="sample" data-sample="pricing">Pricing</button><button type="button" class="sample" data-sample="complaint">Complaint</button><button type="button" class="sample" data-sample="safety">Safety</button><button type="button" class="sample" data-sample="unknown">Ambiguous</button></div>
+    <div class="form-row"><label>Customer name<input name="customer" required maxlength="120" autocomplete="off" placeholder="e.g. Maya Desai"></label><label>Email<input name="email" type="email" required maxlength="254" autocomplete="off" placeholder="maya@example.test"></label></div>
+    <label>Subject<input name="subject" required maxlength="120" placeholder="Repair enquiry"></label>
+    <label>Message<textarea name="message" required maxlength="4000" rows="5" placeholder="What does the customer need?"></textarea></label>
+    <p id="form-error" role="alert" class="error" hidden></p>
+    <div class="dialog-actions"><button type="button" class="subtle" id="cancel-dialog">Cancel</button><button type="submit" class="primary" id="submit-button">Classify enquiry</button></div>
+  </form>
+</dialog>
+<dialog id="evaluation-dialog">
+  <div class="dialog-header"><div><p class="eyebrow">SYNTHETIC BENCHMARK</p><h2>Workflow evaluation</h2></div><button type="button" class="icon-button" id="close-evaluation" aria-label="Close evaluation">×</button></div>
+  <div id="evaluation-body" aria-live="polite"><p class="muted">Loading results…</p></div>
+  <div class="dialog-actions"><button class="subtle" id="done-evaluation">Done</button></div>
+</dialog>
+<dialog id="operations" aria-labelledby="op-title">
+  <div class="dialog-header"><h2 id="op-title"></h2><button class="icon-button" id="op-close" aria-label="Close panel">×</button></div>
+  <div id="op-body"></div><p id="op-error" role="alert" class="error" hidden></p>
+</dialog>
+<script src="/static/operations.js" defer></script>
+<script src="/static/app.js" defer></script>
+</body>
+</html>

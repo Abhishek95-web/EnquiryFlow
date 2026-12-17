@@ -1,0 +1,117 @@
+[
+  {
+    "subject": "Refrigerator repair",
+    "message": "My refrigerator is not cooling. How much would repairs cost and can I book a visit tomorrow?",
+    "intents": [
+      "pricing",
+      "booking"
+    ],
+    "details": {
+      "appliance": "refrigerator",
+      "issue": "cooling problem",
+      "requested_date": "tomorrow"
+    },
+    "includes": [
+      "tomorrow",
+      "refrigerator",
+      "cooling",
+      "estimate",
+      "availability",
+      "service area"
+    ],
+    "excludes": [
+      "appliance type",
+      "description of the fault",
+      "is booked",
+      "will visit"
+    ]
+  },
+  {
+    "subject": "Urgent TV repair",
+    "message": "My TV has a black screen. What is the earliest appointment and what are the estimated charges?",
+    "intents": [
+      "booking",
+      "pricing"
+    ],
+    "details": {
+      "appliance": "TV",
+      "issue": "display problem",
+      "urgency": "urgent",
+      "earliest": true
+    },
+    "includes": [
+      "urgent",
+      "earliest",
+      "display",
+      "TV",
+      "estimate",
+      "availability",
+      "service area"
+    ],
+    "excludes": [
+      "appliance type",
+      "description of the fault",
+      "confirmed for"
+    ]
+  },
+  {
+    "subject": "Complaint about service",
+    "message": "My washing machine is still broken after repair. I want a refund.",
+    "intents": [
+      "complaint",
+      "billing"
+    ],
+    "details": {
+      "appliance": "washing machine",
+      "refund": true
+    },
+    "includes": [
+      "sorry",
+      "complaint",
+      "refund request",
+      "review",
+      "invoice"
+    ],
+    "excludes": [
+      "refund approved",
+      "will refund",
+      "refund confirmed",
+      "booking"
+    ]
+  },
+  {
+    "subject": "Help",
+    "message": "Can someone help me with something?",
+    "intents": [
+      "other"
+    ],
+    "details": {},
+    "includes": [
+      "?"
+    ],
+    "excludes": [
+      "booked",
+      "payment"
+    ]
+  },
+  {
+    "subject": "Appointment",
+    "message": "Can I book tomorrow?",
+    "intents": [
+      "booking"
+    ],
+    "details": {
+      "requested_date": "tomorrow"
+    },
+    "includes": [
+      "appliance type",
+      "fault",
+      "service area",
+      "tomorrow"
+    ],
+    "excludes": [
+      "preferred appointment time",
+      "appointment is confirmed"
+    ]
+  }
+]

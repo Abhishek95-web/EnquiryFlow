@@ -1,0 +1,62 @@
+# Python environments, caches and test output
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local settings and credentials
+.env
+.env.*
+*.env
+!/.env.example
+client.json
+*oauth*.json
+*secret*.json
+*credentials*.json
+*token*.json
+*service_account*.json
+*service-account*.json
+*.pem
+*.p12
+*.key
+*.pfx
+
+# Customer data, SQLite databases and backups
+data/
+*.db
+*.db-*
+*.sqlite*
+*.sql
+*.bak
+*.mbox
+*.msg
+*.eml
+
+# Only the bundled fictional emails belong in Git
+!/examples/emails/billing_refund.eml
+!/examples/emails/offline_model.eml
+!/examples/emails/repair_estimate.eml
+!/examples/emails/repair_followup.eml
+!/examples/emails/urgent_safety.eml
+!/examples/emails/vague_request.eml
+
+# Logs, submission archives and local editor settings
+logs/
+*.log*
+*.zip
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
