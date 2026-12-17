@@ -24,17 +24,8 @@ Use **Business settings** to change services, FAQs, policies, signatures and dea
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    A[Manual entry, email file, Gmail or IMAP] --> B[Python and FastAPI]
-    B --> C[Duplicate check]
-    C --> D[Local classifier and safety rules]
-    D --> E[Draft using policies and conversation history]
-    E --> F[Human review in the browser]
-    F --> G[Copy or export]
-    F --> H[Save Gmail draft or confirm send]
-    B <--> I[(SQLite)]
-```
+<img width="1410" height="1184" alt="mermaid-diagram (11)" src="https://github.com/user-attachments/assets/7c733451-53f5-4a6c-b0b6-cc93be4ec6d4" />
+
 
 The dashboard uses HTML, CSS and JavaScript. Python runs the classifier and serves the dashboard on your computer. SQLite stores tickets, settings and activity in `data/enquiries.db`. After installation, the local workflow works offline without an API key.
 
